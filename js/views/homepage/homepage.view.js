@@ -65,7 +65,7 @@ export function render() {
 
 function getInternalToolBloc(tool) {
   let str = `
-  <a href="${toExternalPath(`http://laz-r.github.io/${tool.repo_id}`)}" class="tool-bloc">
+  <a href="http://laz-r.github.io/${tool.repo_id}" class="tool-bloc">
     <div class="top-area">
       <img src="http://laz-r.github.io/${tool.repo_id}/favicon.ico" />
       <div class="top-infos">
@@ -92,7 +92,7 @@ function getInternalToolsBlocs() {
 
 function getExternalToolBloc(tool) {
   let str = `
-  <a href="${toExternalPath(tool.url)}" class="tool-bloc">
+  <a href="${tool.url}" class="tool-bloc">
     <div class="top-area">
       <img src="${tool.icon_url}" />
       <div class="top-infos">
