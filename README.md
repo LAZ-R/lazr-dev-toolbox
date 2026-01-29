@@ -3,7 +3,7 @@
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  
 
-Version `0.0.0.2`
+Version `0.0.0.3`
 
 **[Try on GitHub Pages](https://laz-r.github.io/lazr-dev-toolbox/)**
 
@@ -20,7 +20,7 @@ This is mostly a *proof of concept* so the code here is awfull, I know.
 
 ## Changelog
 
-- v 0.0.0.2 - fix goto outside site
+- v 0.0.0.3 - fix start_url dans manifest
 
 ---
 
