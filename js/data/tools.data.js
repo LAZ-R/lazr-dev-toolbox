@@ -34,4 +34,18 @@ export const EXTERNAL_TOOLS = [
     desc: 'A CodePen tool that lets you generate a CSS filter to recolor any HTML element (usualy images) with a given hex color.<br><br><i>The code here is used in my <b>Color Helper</b> app.</i>',
     icon_url: 'https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico',
   },
+  {
+    url: 'https://stripesgenerator.com/',
+    label: 'Stripes Generator',
+    short_desc: "CSS Stripes generator",
+    desc: 'A tool that lets you easily generate great CSS stripes.',
+    icon_url: 'https://stripesgenerator.com/favicon-stripes.png',
+  },
+  {
+    url: 'https://html-css-js.com/css/generator/box-shadow/',
+    label: 'Box Shadow Generator',
+    short_desc: "CSS Box Shadow generator",
+    desc: 'A tool that lets you easily generate great CSS box-shadows.',
+    icon_url: 'https://html-css-js.com/images/html-css-js-logo.png',
+  },
 ];
